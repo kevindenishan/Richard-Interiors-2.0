@@ -3,6 +3,8 @@ import { NavBar } from "../Components/NavBar";
 import { ThemeToggle } from "../Components/ThemeToggle";
 import { Footer } from "../Components/Footer";
 
+
+
 export const ContactUs = () => {
     const [fullName, setFullName] = useState("");
     const [email, setEmail] = useState("");
@@ -101,8 +103,8 @@ export const ContactUs = () => {
                                     />
                                 </label>
 
-                                <div className="flex gap-4 mt-2">
-                                    <button type="button" className="secondary-button" onClick={() => window.history.back()}>
+                                <div className="flex gap-8 mt-2 justify-center">
+                                    <button type="button" className="primary-button" onClick={() => window.history.back()}>
                                         Back
                                     </button>
 

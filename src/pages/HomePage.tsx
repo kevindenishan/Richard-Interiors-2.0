@@ -3,6 +3,7 @@ import { ThemeToggle } from "../Components/ThemeToggle";
 import { HeroSection } from "../Components/HeroSection";
 import { HowWeWorks } from "../Components/Howweworks";
 import { Footer } from "../Components/Footer";
+import { HorizontalScroll } from "../Components/HotizondalScroll";
 
 export const HomePage = () => {
   return (
@@ -19,6 +20,7 @@ export const HomePage = () => {
         
       </main>
       <HowWeWorks />
+      <HorizontalScroll />
       {/* {Footer} */}
       <Footer />
     </div>

@@ -1,3 +1,5 @@
+import { ScrollUpButton } from "./UI/ScrollUpButton"
+
 export const HeroSection = () => {
     return <section id="Hero" className="realtive min-h-screen flex flex-col item-center justify-content px-4">
         <div className="container max-w-4xl mx-auto text-center z-5">
@@ -13,14 +15,14 @@ export const HeroSection = () => {
                         Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorum inventore, maiores ab voluptas, odio ex laudantium incidunt eaque tempore placeat adipisci? Odit id doloremque nam est molestias perferendis consequatur nostrum.</span>
                 </p>
                 <div>
-                    <button className="secondary-button" onClick={() => window.location.href = '../src/pages/contact-us.tsx'}>Contact Us</button>
+                    <button className="secondary-button" onClick={() => window.location.href = '/pages/contact-us'}>Contact Us</button>
                 </div>
 
             </div>
 
         </div>
         
-        
+        <ScrollUpButton />
 
 
     </section>
