@@ -59,10 +59,10 @@ export const NavBar = () => {
 
                 <button onClick={() => setIsMenuOpen(prev => !prev)}
                     className="md:hidden fixed top-4 right-5 p-2
-               text-foreground z-60 rounded-md
+               text-foreground z-50 rounded-md
                bg-muted/70 hover:bg-muted
                transition-colors duration-300
-               focus:outline-hidden focus:ring-1
+               focus:outline-none focus:ring-1
                focus:ring-offset-1 focus:ring-primary"
                     aria-label={isMenuOpen ? "Close menu" : "Open menu"}>
                     {isMenuOpen ? <X size={24} /> : <Menu size={24} />}

@@ -7,7 +7,7 @@ export const HeroSection = () => {
             <div className=" space-y-6 pt-65 " >
                 <h1 className=" text-primary text-4xl sm:text-5xl md:text-6xl font-bold mb-6 tracking-tight ">
                     <span className="block text-glow opacity-0 animate-fade-in-delay-2 py-2">Transforming Spaces</span>
-                    <span className="block text-secondary opacity-0 animate-fade-in-delay-1 ">Elevating Living.</span>
+                    <span className="block text-secondary opacity-0 animate-fade-in-delay-1 ">Elevating Living...</span>
 
                 </h1>
                 <p>

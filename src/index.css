@@ -145,15 +145,6 @@
   @apply transition-transform duration-300 hover:scale-[1.05] hover:shadow-lg ease-in-out;
 }
 
-@utility meteor-bg {
-  background: linear-gradient(
-    45deg,
-    rgba(255, 255, 255, 0.8) 0%,
-    rgba(255, 255, 255, 0) 100%
-  );
-  background-size: 200% 200%;
-  animation: meteor 5s linear infinite;
-}
 
 /* =========================================
    COMPONENTS
@@ -192,16 +183,6 @@
          cursor-pointer
          hover:shadow-[0_0_10px_rgba(59,130,246,0.5)] 
          hover:scale-[1.2] transition-all duration-300;
-}
-
-@utility stars {
-  @apply absolute top-0 left-0 w-full h-full rounded-b-full bg-white overflow-hidden 
-         shadow-[0_0_50px_rgba(255,255,255,0.5)];
-}
-
-@utility meteor {
-  @apply absolute w-2 h-20 bg-gradient-to-r from-white via-white/20 to-transparent 
-         rounded-b-full rotate-45 shadow-[0_0_50px_rgba(255,255,255,0.4)];
 }
 
 /* =========================================

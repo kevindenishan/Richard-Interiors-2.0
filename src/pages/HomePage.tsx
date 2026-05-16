@@ -3,7 +3,7 @@ import { ThemeToggle } from "../Components/ThemeToggle";
 import { HeroSection } from "../Components/HeroSection";
 import { HowWeWorks } from "../Components/Howweworks";
 import { Footer } from "../Components/Footer";
-import { HorizontalScroll } from "../Components/HotizondalScroll";
+import { HorizontalScroll } from "../Components/HorizondalScroll";
 
 export const HomePage = () => {
   return (
